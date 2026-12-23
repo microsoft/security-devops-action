@@ -28,13 +28,13 @@
         "@types/mocha": "^10.0.10",
         "@types/node": "^25.6.0",
         "@types/q": "^1.5.8",
-        "@types/sinon": "^21.0.1",
+        "@types/sinon": "^22.0.2",
         "del": "^8.0.1",
         "gulp": "^5.0.1",
         "gulp-cli": "^3.1.0",
         "gulp-typescript": "^6.0.0-alpha.1",
         "mocha": "^11.7.5",
-        "sinon": "^22.0.0",
+        "sinon": "^22.1.0",
         "typescript": "^5.9.3"
     }
 }
