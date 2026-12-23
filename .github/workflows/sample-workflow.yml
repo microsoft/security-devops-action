@@ -24,7 +24,7 @@ jobs:
 
       # Run analyzers
     - name: Run Microsoft Security DevOps Analysis
-      uses: microsoft/security-devops-action@v1
+      uses: microsoft/security-devops-action@5b26a185ff02cf7c100778adeff0ebbf704ca144
       id: msdo
 
       # Upload alerts to the Security tab
